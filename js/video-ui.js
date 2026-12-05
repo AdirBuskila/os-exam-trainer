@@ -167,6 +167,7 @@ function homeCard() {
   return '<div class="card vid-home" role="button" tabindex="0" onclick="go(\'videos\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();go(\'videos\')}">' +
     '<span class="vid-home-ic">🎬</span><div class="vid-home-t"><b>' + T('vid.title').replace(/^🎬\s*/, '') + '</b>' +
     '<span class="progresshint">' + (n ? T('vid.homeProgress', { n: n, m: ALL.length }) : T('vid.homeHint')) + '</span></div>' +
+    '<img class="shosh-wave" src="shosh-wave.svg" width="84" height="84" alt="' + (he() ? 'שוש, המגישה של הסרטונים, מנופפת לשלום' : 'Shosh, the video presenter, waving hello') + '">' +
     '<span class="vid-home-go">' + T('vid.homeGo') + '</span></div>';
 }
 

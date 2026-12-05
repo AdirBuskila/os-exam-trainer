@@ -295,3 +295,7 @@ button.opt.wrong{border-color:var(--bad);background:rgba(255,107,107,.14)}
   .vid-home-go{display:none}
   .vid-nav .btn{padding-inline:10px}
 }
+
+/* Shosh (the video presenter) waving hello in the video home card, between the text and "go" */
+.vid-home .shosh-wave{flex:none;width:84px;height:84px;margin-block:-6px}
+@media(max-width:560px){ .vid-home .shosh-wave{width:64px;height:64px;margin-block:-3px} }
